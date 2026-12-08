@@ -1,0 +1,10 @@
+{
+  "name": "Mongol Poker",
+  "short_name": "Mongol Poker",
+  "description": "Монгол хэл дээрх үнэгүй Texas Hold'em покерын платформ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080b12",
+  "theme_color": "#080b12",
+  "orientation": "any"
+}
